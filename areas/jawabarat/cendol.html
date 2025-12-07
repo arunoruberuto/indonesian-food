@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>チェンドル</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/cendol5.jpg);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">CENDOL</div><br>
+                <div class="subtitle">チェンドル</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      チェンドルは、インドネシアを代表する冷たいデザートで、特に暑い日に人気です。色鮮やかな緑のゼリー状の糸状のチェンドルと甘いココナッツミルクが組み合わさった一品です。主に氷と一緒に提供され、甘さと爽やかさが絶妙に調和しています。チェンドルは、パンダンリーフで香りをつけたゼリーの部分と、ココナッツミルクのクリーミーさ、そして甘いシロップが特徴で、インドネシアの屋台やデザート屋でよく見かける定番スイーツです。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のチェンドル）</h2>
+      <div class="category">チェンドルのゼリー部分</div>
+      <div class="ingredient-item"><span>パンダンリーフエッセンス（またはパンダンリーフの煮出し液）</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>米粉</span><span>50g</span></div>
+      <div class="ingredient-item"><span>タピオカ粉（サゴ粉）</span><span>30g</span></div>
+      <div class="ingredient-item"><span>水</span><span>500ml</span></div>
+      <div class="ingredient-item"><span>砂糖</span><span>100g</span></div>
+      <div class="ingredient-item"><span>塩</span><span>少々</span></div>
+
+      <div class="category">ココナッツミルク</div>
+      <div class="ingredient-item"><span>ココナッツミルク</span><span>400ml</span></div>
+      <div class="ingredient-item"><span>砂糖</span><span>2〜3大さじ（お好みで調整）</span></div>
+      <div class="ingredient-item"><span>塩</span><span>少々</span></div>
+
+      <div class="category">シロップ</div>
+      <div class="ingredient-item"><span>パームシュガー（または普通の砂糖）</span><span>100g</span></div>
+      <div class="ingredient-item"><span>水</span><span>200ml</span></div>
+
+      <div class="category">その他</div>
+      <div class="ingredient-item"><span>氷</span><span>適量</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>チェンドルのゼリー部分を作る</strong>
+              <ul>
+                  <li>中火で鍋を熱し、米粉、タピオカ粉、砂糖、塩を水に溶かして混ぜます。</li>
+                  <li>パンダンリーフエッセンス（またはパンダンリーフの煮出し液）を加え、混ぜ続けながら加熱します。</li>
+                  <li>混合物がとろみを帯び、ゼリー状になったら火を止めます。</li>
+                  <li>ゼリーを冷水に浸し、冷めたら細長い糸状に切ります。これがチェンドルです。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>ココナッツミルクを作る</strong>
+              <ul>
+                  <li>中火で鍋にココナッツミルクを入れ、砂糖と塩を加えてよく混ぜ、温めます。</li>
+                  <li>砂糖が溶けたら、火からおろし、冷ましておきます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>シロップを作る</strong>
+              <ul>
+                  <li>小鍋にパームシュガー（または普通の砂糖）と水を入れて中火で加熱します。</li>
+                  <li>砂糖が完全に溶けたら、火からおろして冷まします。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">4</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>グラスや器に氷を入れ、その上にチェンドル（ゼリー状の部分）をたっぷりと乗せます。</li>
+                  <li>ココナッツミルクとシロップを加え、軽く混ぜてから提供します。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/3eUWsteiMPtvLXhX6" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - ROAST COFFEE KETAPANG
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/jTxmVSKUrB6Azep48" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> バンドン - ES CENDOL BANDUNG 5 SAUDARA
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../jawabarat_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

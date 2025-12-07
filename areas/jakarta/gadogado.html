@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ガドガド</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/gadogado.png);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">GADO-GADO</div><br>
+                <div class="subtitle">ガドガド</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      ガドガドは、インドネシアの伝統的なサラダで、茹でた野菜、卵、豆腐、テンペをピリ辛のピーナッツソースで和えた料理です。ヘルシーで栄養満点な料理として、特に昼食や軽食として人気があります。ガドガドはインドネシア全土で食べられており、地域によって少しずつ具材やソースに違いがあります。ピーナッツソースの濃厚で甘辛い味わいが特徴です。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のガドガド）</h2>
+      <div class="category">主な材料</div>
+      <div class="ingredient-item"><span>インゲン</span><span>100g（茹でる）</span></div>
+      <div class="ingredient-item"><span>ジャガイモ</span><span>2個（茹でて一口大に切る）</span></div>
+      <div class="ingredient-item"><span>ニンジン</span><span>1本（茹でて薄切り）</span></div>
+      <div class="ingredient-item"><span>もやし</span><span>100g（茹でる）</span></div>
+      <div class="ingredient-item"><span>サヤインゲン</span><span>100g（茹でる）</span></div>
+      <div class="ingredient-item"><span>ゆで卵</span><span>4個（半分に切る）</span></div>
+      <div class="ingredient-item"><span>豆腐</span><span>200g（揚げる）</span></div>
+      <div class="ingredient-item"><span>テンペ</span><span>200g（揚げる）</span></div>
+      <div class="ingredient-item"><span>キュウリ</span><span>1本（薄切り）</span></div>
+
+      <div class="category">ピーナッツソース</div>
+      <div class="ingredient-item"><span>ピーナッツ</span><span>100g（炒ってすりつぶす）</span></div>
+      <div class="ingredient-item"><span>赤唐辛子</span><span>3〜5本（お好みで）</span></div>
+      <div class="ingredient-item"><span>ニンニク</span><span>2片（みじん切り）</span></div>
+      <div class="ingredient-item"><span>タマリンドペースト</span><span>大さじ1</span></div>
+      <div class="ingredient-item"><span>ココナッツシュガー（または砂糖）</span><span>大さじ1</span></div>
+      <div class="ingredient-item"><span>醤油（ケチャップ・マニス）</span><span>大さじ2</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>水</span><span>50ml</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>野菜と具材の準備</strong>
+              <ul>
+                  <li>インゲン、サヤインゲン、もやし、ニンジンをそれぞれ茹でておきます。</li>
+                  <li>ジャガイモを茹でて一口大に切ります。</li>
+                  <li>豆腐とテンペを食べやすい大きさに切り、油で揚げます。</li>
+                  <li>ゆで卵を茹でて半分に切ります。</li>
+                  <li>キュウリを薄切りにします。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>ピーナッツソースの作成</strong>
+              <ul>
+                  <li>ピーナッツをフライパンで軽く炒め、すり鉢で粗くすりつぶします。</li>
+                  <li>フライパンに少量の油を熱し、ニンニクと赤唐辛子を炒めて香りを出します。</li>
+                  <li>すりつぶしたピーナッツ、タマリンドペースト、ココナッツシュガー、醤油を加えて混ぜます。</li>
+                  <li>水を少しずつ加え、濃度を調整します。</li>
+                  <li>塩で味を整えます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>茹でた野菜、ジャガイモ、豆腐、テンペをお皿に盛ります。</li>
+                  <li>ゆで卵とキュウリを加えます。</li>
+                  <li>ピーナッツソースを上からたっぷりとかけて、よく混ぜて提供します。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/hdmTKxvmcQoE5gHi9" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - GADO GADO CEMARA
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/QaQ9c3o5ybjF7foA7" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> バンドン - GADO GADO TEUKU ANGKASA
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../jakarta_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

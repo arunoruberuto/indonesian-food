@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>パペダ</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/papeda.png);
+          background-size: 1000px 900px;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">PAPEDA</div><br>
+                <div class="subtitle">パペダ</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      パペダは、インドネシアの東部、特にパプア州とマルク諸島で非常に人気のある料理です。これは、タピオカ粉から作られる粘り気のあるおかゆのような料理で、主に魚のスープと一緒に食べられます。食感は粘り気があり、スープの味をよく吸収します。パペダは、シンプルながら深い味わいが特徴で、特にパプアの伝統的な食文化の一部として愛されています。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のパペダ）</h2>
+      <div class="category">パペダの材料</div>
+      <div class="ingredient-item"><span>タピオカ粉（サゴ粉）</span><span>250g</span></div>
+      <div class="ingredient-item"><span>水</span><span>500ml</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1/2</span></div>
+
+      <div class="category">魚のスープの材料</div>
+      <div class="ingredient-item"><span>魚（オススメはカジキマグロやグルーパー）</span><span>400g（切り身）</span></div>
+      <div class="ingredient-item"><span>玉ねぎ</span><span>2個（みじん切り）</span></div>
+      <div class="ingredient-item"><span>ニンニク</span><span>3片（みじん切り）</span></div>
+      <div class="ingredient-item"><span>赤唐辛子</span><span>2本（みじん切り）</span></div>
+      <div class="ingredient-item"><span>ココナッツミルク</span><span>200ml</span></div>
+      <div class="ingredient-item"><span>サラダ油</span><span>大さじ2</span></div>
+      <div class="ingredient-item"><span>レモングラス</span><span>2本（叩いて裂く）</span></div>
+      <div class="ingredient-item"><span>ガランガル（インディアンジンジャー）</span><span>2スライス</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>黒コショウ</span><span>小さじ1/2</span></div>
+      <div class="ingredient-item"><span>ライムの絞り汁</span><span>1個分</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>パペダを作る</strong>
+              <ul>
+                  <li>中火で鍋に水を入れ、タピオカ粉を少しずつ加えながら混ぜます。</li>
+                  <li>塩を加え、木べらで絶えず混ぜながら、混合物が粘り気を持つまで煮ます。約10〜15分程度煮て、トロトロしたおかゆ状になったら火を止めます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>魚のスープを作る</strong>
+              <ul>
+                  <li>鍋にサラダ油を熱し、玉ねぎ、ニンニク、赤唐辛子を炒め、香りが立つまで炒めます。</li>
+                  <li>レモングラスとガランガルを加え、さらに炒めます。</li>
+                  <li>魚を加え、軽く炒めた後、水を加えて煮ます。</li>
+                  <li>スープが沸騰したら、ココナッツミルクを加え、塩と黒コショウで味を整えます。</li>
+                  <li>魚が完全に煮えたら、火を止め、最後にライム汁を加えます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>パペダを器に盛り、魚のスープをかけて提供します。</li>
+                  <li>お好みで、サンバルやライムを添えても美味しくいただけます。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/z5QdTMZUdffo9qXD8" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - ALENIA PAPUA COFFEE & KITCHEN
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/XNJVkCYXFKEVC2sH7" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - YOUGWA DANAU SENTANI
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../jayapura_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

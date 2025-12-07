@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アヤム・ベトゥトゥ</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/ayambetutu.jpg);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">AYAM・BETUTU</div><br>
+                <div class="subtitle">アヤム・ベトゥトゥ</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+
+                <div class="item">
+                    <blockquote>
+                        アヤム・ベトゥトゥは、インドネシアのバリ島やロンボク島で人気のある伝統料理。香辛料にマリネされた鶏肉をバナナの葉で包み、じっくり蒸し焼きにすることで柔らかくスパイシーな味わいに仕上がります。特別な場面で提供されることが多く、白ご飯やサラダと一緒に楽しむのが定番。
+                    </blockquote>                      
+                </div>
+
+                <div class="item">
+                    <div class="ingredients"><h2>材料（4人分のアヤム・ベトゥトゥ）</h2>
+                        <div class="category">鶏肉の準備</div>
+                        <div class="ingredient-item"><span>鶏肉（丸ごと、または部位に分けても良い）</span><span>1羽（約1kg）</span></div>
+                        <div class="ingredient-item"><span>ターメリック（ウコン）</span><span>小さじ1</span></div>
+                        <div class="ingredient-item"><span>レモングラス</span><span>2本（潰しておく）</span></div>
+                        <div class="ingredient-item"><span>ガランガル（インディアンジンジャー）</span><span>3スライス</span></div>
+                        <div class="ingredient-item"><span>コリアンダー（乾燥）</span><span>小さじ1</span></div>
+                        <div class="ingredient-item"><span>ニンニク</span><span>4片（みじん切り）</span></div>
+                        <div class="ingredient-item"><span>生姜</span><span>2片（みじん切り）</span></div>
+                        <div class="ingredient-item"><span>シャロット（エシャロット）</span><span>4個（みじん切り）</span></div>
+                        <div class="ingredient-item"><span>チリ（赤唐辛子）</span><span>3〜5本（お好みで）</span></div>
+                        <div class="ingredient-item"><span>塩</span><span>小さじ2</span></div>
+                        <div class="ingredient-item"><span>砂糖</span><span>小さじ1</span></div>
+                        <div class="ingredient-item"><span>ケチャップ・マニス（甘い醤油）</span><span>大さじ2</span></div>
+                        <div class="ingredient-item"><span>ライム</span><span>1個（絞る）</span></div>
+                        <div class="ingredient-item"><span>バナナの葉</span><span>（鶏肉を包むため、ない場合はアルミホイルで代用）</span></div>
+                        
+                        <div class="category">オプションのスープ（お好みで）</div>
+                        <div class="ingredient-item"><span>ココナッツミルク</span><span>200ml</span></div>
+                        <div class="ingredient-item"><span>鶏肉の出汁（または水）</span><span>500ml</span></div>
+                        <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+                        <div class="ingredient-item"><span>ナンプラ（魚醤）</span><span>小さじ1（オプション）</span></div>
+                    </div>
+                </div>
+                <div class="item">
+
+                    <div class="how-to-make"><h2><b>作り方</b></h2>
+                        <div class="step">
+                          <div class="step-number">1</div>
+                          <div>
+                            <strong>鶏肉のマリネ</strong>
+                            <ul>
+                              <li>鶏肉をきれいに洗い、余分な脂肪を取り除きます。</li>
+                              <li>鶏肉にターメリック、塩、砂糖をまぶし、ライム汁を絞ります。</li>
+                              <li>ニンニク、ショウガ、シャロット、赤唐辛子をフードプロセッサーでペースト状にします。</li>
+                              <li>このペーストにレモングラス、ガランガル、コリアンダーを加え、鶏肉にまんべんなく塗り込みます。</li>
+                              <li>マリネした鶏肉を少なくとも1時間（可能ならば一晩）冷蔵庫で寝かせます。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      
+                        <div class="step">
+                          <div class="step-number">2</div>
+                          <div>
+                            <strong>鶏肉を包む</strong>
+                            <ul>
+                              <li>バナナの葉を軽く焼いて柔らかくし、鶏肉をその上に置きます。</li>
+                              <li>鶏肉をしっかりとバナナの葉で包み、包み終わったらしっかりと縛ります。</li>
+                              <li>（バナナの葉が手に入らない場合は、アルミホイルで代用できます。）</li>
+                            </ul>
+                          </div>
+                        </div>
+                      
+                        <div class="step">
+                          <div class="step-number">3</div>
+                          <div>
+                            <strong>鶏肉を蒸す</strong>
+                            <ul>
+                              <li>低温でじっくりと蒸し焼きにするため、蒸し器や大きな鍋に水を張り、沸騰させます。</li>
+                              <li>包んだ鶏肉を蒸し器に入れ、1時間〜1時間半ほど蒸し続けます。</li>
+                              <li>鶏肉が完全に柔らかくなるまで蒸します。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      
+                        <div class="step">
+                          <div class="step-number">4</div>
+                          <div>
+                            <strong>オプションのスープを作る</strong>
+                            <ul>
+                              <li>ココナッツミルクと鶏肉の出汁を鍋に入れ、塩とナンプラを加えて軽く煮立たせます。</li>
+                              <li>鶏肉のスープとして、蒸し焼きした後にサーブできます。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      
+                        <div class="step">
+                          <div class="step-number">5</div>
+                          <div>
+                            <strong>盛り付けと提供</strong>
+                            <ul>
+                              <li>蒸し上がった鶏肉をバナナの葉から取り出し、食べやすい大きさに切り分けます。</li>
+                              <li>白ご飯やサラダと一緒に提供します。オプションで、スープをかけても美味しくいただけます。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                </div>
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/hYc7BemGoUbH72br7" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> バリ島 - AYAM BETUTU KHAS GILIMANUK
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/wSHsPjmLJwmMW9jJ8" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> バリ島 - AYAM BETUTU MEN TEMPEH
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../bali_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

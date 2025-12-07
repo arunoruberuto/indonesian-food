@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>バタゴール</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/batagor.jpg);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">BATAGOR</div><br>
+                <div class="subtitle">バタゴール</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      バタゴールは、インドネシアのスナックで、揚げた豆腐とテンペにピーナッツソースをかけた人気の料理です。「バタゴール」という名前は、バクソ（肉団子）とゴール（揚げる）を組み合わせた言葉で、豆腐やテンペを使った揚げ物です。外はカリッと、中はふんわりとした食感が特徴で、ピーナッツソースと一緒に食べると絶妙な味わいが楽しめます。インドネシアの屋台やレストランでよく見かける料理で、軽食やおやつとして親しまれています。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のバタゴール）</h2>
+      <div class="category">バタゴールの具材</div>
+      <div class="ingredient-item"><span>豆腐（しっかりと水切りしたもの）</span><span>300g</span></div>
+      <div class="ingredient-item"><span>テンペ</span><span>200g</span></div>
+      <div class="ingredient-item"><span>春巻きの皮</span><span>10枚</span></div>
+      <div class="ingredient-item"><span>鶏ひき肉（オプション）</span><span>100g</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1/2</span></div>
+      <div class="ingredient-item"><span>胡椒</span><span>小さじ1/4</span></div>
+      <div class="ingredient-item"><span>ニンニク（みじん切り）</span><span>2片</span></div>
+      <div class="ingredient-item"><span>鶏がらスープの素</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>サラダ油（揚げ用）</span><span>適量</span></div>
+
+      <div class="category">ピーナッツソース</div>
+      <div class="ingredient-item"><span>ピーナッツ</span><span>100g（炒っておく）</span></div>
+      <div class="ingredient-item"><span>ニンニク</span><span>2片（みじん切り）</span></div>
+      <div class="ingredient-item"><span>唐辛子</span><span>2〜3本（お好みで調整）</span></div>
+      <div class="ingredient-item"><span>砂糖</span><span>大さじ2</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1/2</span></div>
+      <div class="ingredient-item"><span>ライム汁</span><span>大さじ1</span></div>
+      <div class="ingredient-item"><span>鶏がらスープの素</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>水</span><span>100ml</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>バタゴールの具材を準備する</strong>
+              <ul>
+                  <li>豆腐はしっかりと水切りし、1.5cm角に切ります。</li>
+                  <li>テンペも同様に1.5cm角に切ります。</li>
+                  <li>春巻きの皮を広げ、豆腐とテンペを適量のせます。お好みで鶏ひき肉も加えます。</li>
+                  <li>塩、胡椒、鶏がらスープの素、みじん切りにしたニンニクを加え、軽く混ぜて包みます。</li>
+                  <li>春巻きの皮をしっかりと閉じて、揚げたときに具材がこぼれないようにします。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>ピーナッツソースを作る</strong>
+              <ul>
+                  <li>ピーナッツをフライパンで軽く炒り、細かく砕きます。</li>
+                  <li>フードプロセッサーまたはすり鉢を使って、ニンニク、唐辛子、砂糖、塩、ピーナッツをペースト状にします。</li>
+                  <li>鶏がらスープの素とライム汁、水を加えて、滑らかなソースに仕上げます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>バタゴールを揚げる</strong>
+              <ul>
+                  <li>中火でサラダ油をフライパンに熱し、準備したバタゴールを揚げます。</li>
+                  <li>両面が黄金色になるまで揚げ、カリッとした食感を出します。</li>
+                  <li>揚げたバタゴールは油を切り、キッチンペーパーに乗せて余分な油を取ります。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">4</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>揚げたバタゴールをお皿に並べ、ピーナッツソースをたっぷりとかけます。</li>
+                  <li>お好みでライムを添えて、酸味を加えても美味しいです。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/2f892ykhtC72YAHPA" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - Batagor Ihsan Rawamangun
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/7BtADZd9nJCWdBrbA" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> バンドン - Batagor Haji Yunus
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../bandung_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

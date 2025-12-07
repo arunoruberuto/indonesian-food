@@ -1,0 +1,121 @@
+[
+    {
+        "name": "ジャカルタ",
+        "coordinates": [-6.2088, 106.8456],
+        "description": "インドネシアの活気あふれる首都",
+        "image": "city/jakarta.png",
+        "url": "areas/jakarta.html"
+    },
+    {
+        "name": "スラバヤ",
+        "coordinates": [-7.2575, 112.7521],
+        "description": "インドネシアで二番目に大きな都市",
+        "image": "city/jawatimur.jpg",
+        "url": "areas/jawatimur.html"
+    },
+    {
+        "name": "メダン",
+        "coordinates": [3.5952, 98.6722],
+        "description": "スマトラ島最大の都市",
+        "image": "city/medan.jpg",
+        "url": "areas/medan.html"
+    },
+    {
+        "name": "バンドン",
+        "coordinates": [-6.9175, 107.6191],
+        "description": "大学やテクノロジー産業で知られる都市",
+        "image": "city/bandung.jpg",
+        "url": "areas/bandung.html"
+    },
+    {
+        "name": "マカッサル",
+        "coordinates": [-5.1477, 119.4327],
+        "description": "スラウェシ島の活気ある港町",
+        "image": "city/makassar.png",
+        "url": "areas/makassar.html"
+    },
+    {
+        "name": "パレンバン",
+        "coordinates": [-2.9909, 104.7566],
+        "description": "大河と美しい橋で有名な都市",
+        "image": "city/palembang.jpg",
+        "url": "areas/palembang.html"
+    },
+    {
+        "name": "バリ",
+        "coordinates": [-8.4095, 115.1889],
+        "description": "世界的に有名な観光地の島",
+        "image": "city/bali.jpeg",
+        "url": "areas/bali.html"
+    },
+    {
+        "name": "アチェ",
+        "coordinates": [5.5483, 95.3238],
+        "description": "インドネシア最西端の州",
+        "image": "city/aceh.jpg",
+        "url": "areas/aceh.html"
+    },
+    {
+        "name": "パダン",
+        "coordinates": [-0.9471, 100.4172],
+        "description": "伝統的な料理で有名な都市",
+        "image": "city/padang.jpg",
+        "url": "areas/padang.html"
+    },
+    {
+        "name": "ポンティアナック",
+        "coordinates": [-0.0263, 109.3425],
+        "description": "赤道直下に位置する都市",
+        "image": "city/pontianak.jpg",
+        "url": "areas/pontianak.html"
+    },
+    {
+        "name": "マナド",
+        "coordinates": [1.4748, 124.8421],
+        "description": "スパイシーな料理で有名な都市",
+        "image": "city/manado.jpg",
+        "url": "areas/manado.html"
+    },
+    {
+        "name": "ジャヤプラ",
+        "coordinates": [-2.5337, 140.7181],
+        "description": "パプア州の州都",
+        "image": "city/jayapura.jpg",
+        "url": "areas/jayapura.html"
+    },
+    {
+        "name": "西ジャワ",
+        "coordinates": [-6.6000, 107.0000],
+        "description": "スンダ文化と美しい自然で知られる州",
+        "image": "city/jawabarat.jpeg",
+        "url": "areas/jawabarat.html"
+    },
+    {
+        "name": "ロンボク",
+        "coordinates": [-8.6500, 116.3244],
+        "description": "美しいビーチとリンジャニ山で有名な島",
+        "image": "city/lombok.png",
+        "url": "areas/lombok.html"
+    },
+    {
+        "name": "バンジャルマシン",
+        "coordinates": [-3.3167, 114.5900],
+        "description": "「千の川の街」として知られる南カリマンタンの都市",
+        "image": "city/banjarmasin.png",
+        "url": "areas/banjarmasin.html"
+    },
+    {
+        "name": "バンカ・ブリトゥン",
+        "coordinates": [-2.7411, 106.4406],
+        "description": "スズ鉱業と美しいビーチで有名な群島",
+        "image": "city/bangkabelitung.jpg",
+        "url": "areas/bangkabelitung.html"
+    },
+    {
+        "name": "中ジャワ",
+        "coordinates": [-7.3000, 110.1000],
+        "description": "セマランやジョグジャカルタを中心に豊かな文化遺産を持つ州",
+        "image": "city/jawatengah.jpg",
+        "url": "areas/jawatengah.html"
+    }
+]

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コンロ・バカル</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/konrobakar.jpeg);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main" style="font-size: 36px;">KONRO・BAKAR</div><br>
+                <div class="subtitle">コンロ・バカル</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      コンロ・バカルは、インドネシアのスラウェシ島（特にマカッサル地方）で非常に人気のある料理で、柔らかい牛の骨付き肉を特製の香辛料でマリネし、炭火で焼いた料理です。この料理は、深い味わいを持つ甘辛いタレが特徴で、牛肉がジューシーで柔らかく、スパイシーな風味がしっかりと染み込んでいます。コンロ・バカルは、通常、白ご飯と一緒に提供され、特別な場面でも食べられます。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のコンロ・バカル）</h2>
+      <div class="category">肉の準備</div>
+      <div class="ingredient-item"><span>牛の骨付き肉（コンロ）</span><span>500g（牛の肋骨や肩肉など）</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>黒コショウ</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>ココナッツオイル</span><span>大さじ2</span></div>
+
+      <div class="category">香辛料ペースト</div>
+      <div class="ingredient-item"><span>シャロット（エシャロット）</span><span>5個（みじん切り）</span></div>
+      <div class="ingredient-item"><span>ニンニク</span><span>4片（みじん切り）</span></div>
+      <div class="ingredient-item"><span>赤唐辛子</span><span>3〜5本（お好みで調整）</span></div>
+      <div class="ingredient-item"><span>生姜</span><span>3片（みじん切り）</span></div>
+      <div class="ingredient-item"><span>コリアンダー（乾燥）</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>クミン（乾燥）</span><span>小さじ1/2</span></div>
+      <div class="ingredient-item"><span>ターメリック（ウコン）</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>ケチャップ・マニス（甘い醤油）</span><span>大さじ2</span></div>
+      <div class="ingredient-item"><span>魚醤（ナンプラ）</span><span>小さじ1（オプション）</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>砂糖</span><span>小さじ1</span></div>
+
+      <div class="category">タレ（オプション）</div>
+      <div class="ingredient-item"><span>ケチャップ・マニス（甘い醤油）</span><span>50ml</span></div>
+      <div class="ingredient-item"><span>魚醤（ナンプラ）</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>ライム汁</span><span>1個分</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>牛肉の下準備</strong>
+              <ul>
+                  <li>牛の骨付き肉をきれいに洗い、余分な脂肪を取り除きます。</li>
+                  <li>塩と黒コショウで肉に軽く下味をつけ、ココナッツオイルで全体にまぶします。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>香辛料ペーストの準備</strong>
+              <ul>
+                  <li>フードプロセッサーで、シャロット、ニンニク、赤唐辛子、生姜をペースト状にします。</li>
+                  <li>コリアンダー、クミン、ターメリックを加えてさらに混ぜます。</li>
+                  <li>ペーストにケチャップ・マニス、ナンプラ、塩、砂糖を加え、さらに混ぜます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>牛肉をマリネ</strong>
+              <ul>
+                  <li>ペーストを牛肉にまんべんなく塗り込みます。</li>
+                  <li>マリネした牛肉をラップで包み、冷蔵庫で少なくとも1時間（できれば一晩）寝かせます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">4</div>
+          <div>
+              <strong>焼く</strong>
+              <ul>
+                  <li>グリルまたは炭火を中火に熱し、牛肉を炭火でじっくりと焼きます。</li>
+                  <li>牛肉が焼けるまで、約20〜30分程度焼き続けます。途中で残ったタレを塗りながら焼くと、風味が増します。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">5</div>
+          <div>
+              <strong>タレを作る（オプション）</strong>
+              <ul>
+                  <li>小さな鍋にケチャップ・マニス、ナンプラ、ライム汁を入れて軽く煮詰め、焼いた牛肉にかけるためのタレを作ります。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">6</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>焼き上がった牛肉を食べやすい大きさに切り分け、タレをかけます。</li>
+                  <li>白ご飯やサラダと一緒に提供します。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/mLwAsKB1WG6sRcjb8" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - SOP KONRO KAREBOSI
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/4VLraGdpuyXV1Chi7" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> スラバヤ- DAENG DALLE
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../makassar_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

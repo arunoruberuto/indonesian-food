@@ -1,0 +1,120 @@
+[
+    {
+        "name": "Jakarta",
+        "coordinates": [-6.2088, 106.8456],
+        "description": "The vibrant capital city of Indonesia",
+        "image": "/city/jakarta.png",
+        "url": "/areas/jakarta.html"
+    },
+    {
+        "name": "Surabaya",
+        "coordinates": [-7.2575, 112.7521],
+        "description": "The second largest city in Indonesia",
+        "specialty": {
+            "name": "Rujak Cingur",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rujak_cingur_surabaya.JPG",
+            "description": "Unique salad with vegetables, tofu, tempeh, and cow snout"
+        }
+    },
+    {
+        "name": "Medan",
+        "coordinates": [3.5952, 98.6722],
+        "description": "The largest city in Sumatra",
+        "specialty": {
+            "name": "Bika Ambon",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bika_ambon.jpg",
+            "description": "Sweet cake made from coconut milk, tapioca, and eggs"
+        }
+    },
+    {
+        "name": "Bandung", 
+        "coordinates": [-6.9175, 107.6191],
+        "description": "Known for its universities and tech scene",
+        "specialty": {
+            "name": "Batagor",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Batagor_bandung.JPG",
+            "description": "Deep-fried dumplings with peanut sauce"
+        }
+    },
+    {
+        "name": "Makassar",
+        "coordinates": [-5.1477, 119.4327],
+        "description": "A bustling port city in Sulawesi",
+        "specialty": {
+            "name": "Coto Makassar",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Coto_Makassar.JPG",
+            "description": "Hearty beef soup with garlic and traditional spices"
+        }
+    },
+
+    {
+        "name": "Palembang",
+        "coordinates": [-2.9909, 104.7566],
+        "description": "Known for its river and bridges",
+        "specialty": {
+            "name": "Pempek",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pempek.jpg",
+            "description": "Fish cakes served with a sweet and sour sauce"
+        }
+    },
+    {
+        "name": "Bali",
+        "coordinates": [-8.4095, 115.1889],
+        "description": "A world-famous island destination",
+        "specialty": {
+            "name": "Babi Guling",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Babi_Guling_Bali.jpg",
+            "description": "Balinese roasted suckling pig with traditional spices"
+        }
+    },
+    {
+        "name": "Aceh",
+        "coordinates": [5.5483, 95.3238],
+        "description": "The westernmost province of Indonesia",
+        "specialty": {
+            "name": "Mie Aceh",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mie_Aceh.JPG",
+            "description": "Spicy noodles with meat or seafood in a rich curry broth"
+        }
+    },
+    {
+        "name": "Padang",
+        "coordinates": [-0.9471, 100.4172],
+        "description": "Famous for its cuisine",
+        "specialty": {
+            "name": "Rendang",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rendang_daging_sapi_asli_Padang.JPG",
+            "description": "Slow-cooked dry beef curry with coconut milk and spices"
+        }
+    },
+    {
+        "name": "Pontianak",
+        "coordinates": [-0.0263, 109.3425],
+        "description": "Located right on the equator",
+        "specialty": {
+            "name": "Pengkang",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pengkang.jpg",
+            "description": "Sticky rice filled with shrimp, grilled in banana leaves"
+        }
+    },
+    {
+        "name": "Manado",
+        "coordinates": [1.4748, 124.8421],
+        "description": "Famous for its spicy cuisine",
+        "specialty": {
+            "name": "Tinutuan",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tinutuan.jpg",
+            "description": "Traditional Manadonese porridge with rice, vegetables, and spices"
+        }
+    },
+    {
+        "name": "Jayapura",
+        "coordinates": [-2.5337, 140.7181],
+        "description": "The capital of Papua",
+        "specialty": {
+            "name": "Papeda",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Papeda.jpg",
+            "description": "Sticky sago porridge served with spicy fish soup"
+        }
+    }
+]

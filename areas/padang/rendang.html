@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ルンダン</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/rendang.jpg);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">RENDANG</div><br>
+                <div class="subtitle">ルンダン</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      ルンダンは、スマトラ島西部（ミナンカバウ）の伝統的な料理であり、世界で最も美味しい料理の一つとして知られています。この料理は、牛肉をココナッツミルクとスパイスでじっくりと煮込み、汁気がなくなるまで長時間調理することで、濃厚な味わいと深い香りが特徴です。ルンダンは、伝統的な儀式やお祝いの席でよく提供され、「ナシ・パダン（Nasi Padang）」の代表的なおかずの一つでもあります。牛肉以外にも、鶏肉、卵、ジャックフルーツ、ジェンコール（Jengkol）などを使ったバリエーションもあります。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のルンダン・サピ）</h2>
+      <div class="category">主な材料</div>
+      <div class="ingredient-item"><span>牛肉</span><span>500g（スネ肉またはモモ肉、角切り）</span></div>
+      <div class="ingredient-item"><span>ココナッツミルク</span><span>1リットル（ココナッツ1個分）</span></div>
+      <div class="ingredient-item"><span>レモングラス</span><span>2本（叩いてつぶす）</span></div>
+      <div class="ingredient-item"><span>サラムリーフ（インドネシアの月桂樹）</span><span>3枚</span></div>
+      <div class="ingredient-item"><span>コブミカンの葉</span><span>4枚</span></div>
+      <div class="ingredient-item"><span>ウコンの葉</span><span>2枚（あれば、結んでおく）</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>パームシュガー（または砂糖）</span><span>小さじ1（お好みで）</span></div>
+
+      <div class="category">スパイスペースト（すりつぶす）</div>
+      <div class="ingredient-item"><span>赤小玉ねぎ</span><span>6個（またはエシャロット）</span></div>
+      <div class="ingredient-item"><span>にんにく</span><span>4片</span></div>
+      <div class="ingredient-item"><span>キャンドルナッツ</span><span>3粒（またはマカダミアナッツ）</span></div>
+      <div class="ingredient-item"><span>赤唐辛子（大）</span><span>5本</span></div>
+      <div class="ingredient-item"><span>赤唐辛子（中）</span><span>5本（お好みで調整）</span></div>
+      <div class="ingredient-item"><span>ガランガル（南姜）</span><span>3cm</span></div>
+      <div class="ingredient-item"><span>生姜</span><span>3cm</span></div>
+      <div class="ingredient-item"><span>ウコン（ターメリック）</span><span>2cm</span></div>
+      <div class="ingredient-item"><span>コリアンダーパウダー</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>クミン（炒ってから粉末にする）</span><span>小さじ1/2</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>スパイスの準備</strong>
+              <ul>
+                  <li>スパイスペーストの材料をすり鉢やミキサーで滑らかになるまで潰す。</li>
+                  <li>大きめの鍋に油を熱し、スパイスペーストを入れて炒める。</li>
+                  <li>香りが立ってきたら、レモングラス、サラムリーフ、コブミカンの葉、ウコンの葉を加えてさらに炒める。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>ルンダンを煮込む</strong>
+              <ul>
+                  <li>牛肉を加え、スパイスがしっかり絡むように炒める。</li>
+                  <li>ココナッツミルクを少しずつ加えながら混ぜ、沸騰させる。</li>
+                  <li>塩とパームシュガーで味を調え、中火で煮る。</li>
+                  <li>ときどきかき混ぜながら、弱火で2～3時間じっくり煮込む。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>水分を飛ばす</strong>
+              <ul>
+                  <li>煮込むにつれてココナッツミルクの水分が減り、とろみが出てくる。</li>
+                  <li>水分がほぼなくなり、牛肉にスパイスがしっかり絡み、油が浮いてきたら完成。</li>
+                  <li>より乾燥したルンダンにする場合は、さらに弱火で炒めながら煮詰める。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">4</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>ルンダンを皿に盛り、炊きたてのご飯と一緒に提供する。</li>
+                  <li>お好みで野菜やサンバル（インドネシアの辛味ソース）を添えると、さらに美味しくなる。</li>
+                  <li>ルンダンは保存性が高く、翌日以降に食べると味がさらに馴染んで美味しくなる。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/ZxDDiNb1kXnD43hh7" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - Rumah Makan Simay
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/iSPLYW1vYBZgNkgb6" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - SARI RENDANG PONDOK INDAH
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../padang_list.html'; 
+        }, 1000);
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

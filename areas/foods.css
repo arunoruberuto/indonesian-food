@@ -1,0 +1,352 @@
+@font-face {
+    font-family: 'MPLUS1p-Regular';
+    src: url(../fonts/MPLUS1p-Regular.woff2) format('woff2'),
+         url(../fonts/MPLUS1p-Regular.woff) format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+* {
+  caret-color: transparent;
+}
+body{
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: white;
+    color: black;
+}
+::-webkit-scrollbar {
+    display: none;
+  }
+
+/* Container untuk tombol */
+.button-container {
+    position: fixed; /* Sticky, ngikut pas scroll */
+    top: 0; /* Jarak dari atas */
+    left: 0; /* Jarak dari kiri */
+    display: flex;
+    z-index: 1000; /* Pastikan tombol di atas elemen lain */
+}
+
+/* Styling tombol */
+.sticky-btn {
+    width: 60px;
+    height: 60px;
+    background-color: #1a2525; /* Warna gelap sesuai gambar */
+    border: none;
+ /* Bikin bulat */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none; /* Biar nggak bisa di-select */
+    transition-property: transform, background-color, opacity;
+    transition-duration: 0.6s, 0.6s, 0.6s;
+    transition-delay: 0s, 0s, 0s;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1); /* Animasi smooth */
+}
+
+/* Ikon di dalam tombol */
+.sticky-btn .icon {
+    width: 20px;
+    height: 20px;
+    stroke: white; /* Awalnya putih */
+    transition: stroke 0.3s cubic-bezier(0.16, 1, 0.3, 1); /* Transisi warna ikon */
+}
+
+/* Hover effect */
+.sticky-btn:hover {
+    background-color: white; /* Jadi putih pas hover */
+    transform: matrix(0.7, 0, 0, 0.7, 0, 0); /* Transform sesuai request */
+}
+
+.sticky-btn:hover .icon {
+    stroke: black; /* Ikon jadi hitam pas hover */
+}
+
+.container-fuild{
+    height: 100vh;
+    overflow-x: hidden;
+    perspective: 20px;
+}
+.banner{
+    height: 100vh;
+    display: flex;
+    justify-content: right;
+    align-items: top;
+    position: relative;
+    transform-style: preserve-3d;
+}
+.bg::before{
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    content: '';
+    background-image: linear-gradient(
+        to top, #010001, transparent
+    );
+    bottom: 0;
+}
+.content{
+    position: absolute; /* Ensures it appears inside .banner */
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%, -50%) translateZ(10px);
+    font-weight: bold;
+    font-size: xxx-large;
+    text-align: center;
+    -webkit-text-stroke: 1px white; /* Outline putih */
+}
+/* tes */
+.content .subtitle{
+    font-family: 'MPLUS1p-Regular', sans-serif;
+}
+/* text anim */
+.text-main, .subtitle {
+  display: inline-block; /* Biar teks tetap inline */
+}
+.text-main span, .subtitle span {
+  display: inline-block;
+  opacity: 0; /* Awalnya transparan */
+  animation: fadeIn 0.7s ease forwards; /* Animasi fade-in */
+  animation-delay: 0s; /* Delay diatur via JS */
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(10px); /* Efek muncul dari bawah */
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+/* text anim */
+.container{
+    width: 1200px;
+    max-width: 100%;
+    margin: auto;
+    padding-bottom: 100px;
+}
+header{
+    position: absolute;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 1200px;
+    max-width: 100%;
+    padding: 40px 0;
+}
+
+
+.library{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: (3, auto);
+    margin-top: 100px;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+.library .item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    transition: 0.5s;
+    opacity: 0;
+    transition-delay: 0.3s;
+    grid-column: 2;
+    grid-row: 1;
+}
+.library .item:nth-child(2){
+    border-radius: 20px;
+    border: 2px solid #6f432a;
+    background-color: #f8f3ea;
+    transition-delay: 0.5s;
+    grid-column: 1;
+    grid-row: 2;
+}
+.library .item:nth-child(3){
+    transition-delay: 0.9s;
+    grid-column: span 2;
+    grid-row: 3;
+    border-radius: 20px;
+    border: 2px solid #6f432a;
+    background-color: #f8f3ea;
+}
+
+.ingredients {
+    width: 90%;
+    margin: 0px 20px 20px 20px;
+}
+.ingredient-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #6f432a;
+}
+.ingredient-item:last-child {
+    border-bottom: none;
+}
+.category {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* blockquote */
+blockquote {
+    font-family: 'MPLUS1p-Regular', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    color: #333;
+    padding: 20px;
+    border-left: 4px solid #6f432a; /* warna aksen biar ada tropical vibes */
+    background: #f8f3ea; /* krem lembut */
+    margin: 30px 0;
+    position: relative;
+  }
+  
+  blockquote::before, blockquote::after {
+    content: '“';
+    font-size: 3rem;
+    color: #f4a261;
+    position: absolute;
+  }
+  
+  blockquote::before {
+    top: -10px;
+    left: 10px;
+  }
+  
+  blockquote::after {
+    bottom: -20px;
+    right: 10px;
+  }
+
+/* howtomake */
+.how-to-make {
+    margin: 0px 20px 20px 20px;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 3px solid #6f432a; /* Maroon color */
+  }
+  .step:first-child {
+    border-top: none;
+  }
+  .step-number {
+    width: 30px;
+    height: 30px;
+    background-color: #6f432a;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+  }
+  ul {
+    margin: 10px 0 0 20px;
+    padding-left: 20px;
+    list-style-type: disc;
+  }
+
+.des{
+    width: 70%;
+    text-align: center;
+    margin: 100px auto;
+    transition: 0.5s;
+    transform: translateY(30px);
+    opacity: 0;
+}
+.library.active .item{
+    opacity: 1;
+}
+.des.active{
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+/* osusume */
+.restaurant-box {
+    background-color: #f8f3ea;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .restaurant-box h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-decoration-color: #f4a261; /* Warna kuning tropis */
+    -webkit-text-decoration-color: #f4a261;
+    text-underline-offset: 10px; /* Jarak garis dari teks, bisa disesuaikan */
+    -webkit-text-underline-offset: 5px;
+  }
+  
+  /* Styling untuk ul khusus Restoran */
+  .restaurant-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .restaurant-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 0;
+    transition: color 0.3s, transform 0.3s;
+  }
+  
+  .restaurant-link:hover {
+    color: #007bff;
+    transform: translateX(5px);
+  }
+  
+  .restaurant-link:active {
+    color: #0056b3;
+  }
+  
+  .restaurant-icon {
+    width: 100px;
+    height: 100px;
+  }
+
+  .reveal-circle {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    transform: scale(0);
+    z-index: 1000;
+  }
+  /* footer */
+  .footer {
+    background-color: #f8f3ea;
+    border-top: 3px solid #6f432a;
+    padding: 10px;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #333;
+    font-size: 14px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+.footer p {
+    margin: 0;
+    font-weight: 600;
+}
+  

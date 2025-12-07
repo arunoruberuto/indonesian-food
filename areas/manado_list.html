@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マナド・料理</title>
+    <link rel="stylesheet" href="foodlist.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../pano_cut/manado_c.png);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">MANADO</div><br>
+                <div class="subtitle">マナド</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+      
+            <div class="slider">
+              <div class="list">
+                <div class="item active">
+                  <a href="manado/tinutuan.html"><img src="../plate/tinutuan_p.png"></a>
+                </div>
+              </div>
+              <div class="circle">
+                  腹が減っては戦はできぬ - 食の喜びは、心の喜び - 食は心なり - 美味しい一口、幸せひとしずく -
+              </div>
+
+              <div class="arow">
+                  <button id="prev"><</button>
+                  <button id="next">></button>
+              </div>
+          </div>
+      </div>
+    <script src="foodlist.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+      // Animasi layar slide ke bawah
+      gsap.to('body', { y: '100%', duration: 1, ease: 'power2.inOut' });
+      
+      setTimeout(function() {
+          window.location.href = 'manado.html'; // Redirect setelah animasi selesai
+      }, 1000); // Waktu yang sama dengan durasi animasi
+    });
+    </script>
+</body>
+</html>

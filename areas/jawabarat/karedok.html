@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カレドック</title>
+    <link rel="stylesheet" href="../foods.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      .bg{
+          position: relative;
+          width: 60%;
+          height: 100%;
+          background-image: url(../../food/karedok.jpg);
+          background-size: cover;
+          background-position: top right;
+          transform: translateZ(-10px) scale(1.);
+          clip-path: inset(0 0 10% 0);
+      }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <button class="sticky-btn mute-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+                <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+                <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+            </svg>
+        </button>
+        <button class="sticky-btn close-btn">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6L6 18"></path>
+                <path d="M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    
+    <div class="container-fuild">
+        <div class="banner">
+            <div class="content">
+                <div class="text-main">KAREDOK</div><br>
+                <div class="subtitle">カレドック</div>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <div class="container">
+
+
+            <div class="library allowActive">
+<!-- start -->
+<div class="item">
+  <blockquote>
+      カレドックは、インドネシアの西ジャワ（バンドン地域）発祥のサラダ料理で、新鮮な野菜を使い、ピリ辛で香り高いサンバル・ピーナッツソースで和えたものです。具材として使われる野菜は、通常、きゅうり、豆もやし、ナス、トウガラシの葉、キャベツなどが使われます。カレドックは、ヘルシーでありながらも味が濃厚で、特に暑い季節に人気があります。また、インドネシアでは一般的に軽食として、または主菜のサイドとして食べられます。
+  </blockquote>                      
+</div>
+
+<div class="item">
+  <div class="ingredients"><h2>材料（4人分のカレドック）</h2>
+      <div class="category">主な材料</div>
+      <div class="ingredient-item"><span>きゅうり</span><span>1本（薄切り）</span></div>
+      <div class="ingredient-item"><span>豆もやし</span><span>100g（軽く茹でる）</span></div>
+      <div class="ingredient-item"><span>茄子</span><span>1本（薄切り、軽く茹でる）</span></div>
+      <div class="ingredient-item"><span>キャベツ</span><span>2枚（茹でて細かく切る）</span></div>
+      <div class="ingredient-item"><span>トウガラシの葉（サラダ用、あれば）</span><span>適量</span></div>
+      <div class="ingredient-item"><span>インゲン豆（オプション）</span><span>50g（軽く茹でる）</span></div>
+
+      <div class="category">サンバル・ピーナッツソース（ペースト）</div>
+      <div class="ingredient-item"><span>ピーナッツ（ローストしたもの）</span><span>100g</span></div>
+      <div class="ingredient-item"><span>赤唐辛子</span><span>3本（お好みで調整）</span></div>
+      <div class="ingredient-item"><span>ニンニク</span><span>2片</span></div>
+      <div class="ingredient-item"><span>ライムジュース（またはタマリンド）</span><span>大さじ1</span></div>
+      <div class="ingredient-item"><span>砂糖</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>塩</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>しょっつる（インディアンフィッシュソース、オプション）</span><span>小さじ1</span></div>
+      <div class="ingredient-item"><span>水</span><span>50ml（調整用）</span></div>
+  </div>
+</div>
+
+<div class="item">
+  <div class="how-to-make"><h2><b>作り方</b></h2>
+      <div class="step">
+          <div class="step-number">1</div>
+          <div>
+              <strong>野菜の準備</strong>
+              <ul>
+                  <li>きゅうりを薄切りにし、豆もやし、ナス、インゲン豆、キャベツをそれぞれ茹でます。茹で過ぎないように注意し、シャキシャキ感を保つようにします。</li>
+                  <li>全ての野菜をボウルに入れて、混ぜ合わせます。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">2</div>
+          <div>
+              <strong>サンバル・ピーナッツソースを作る</strong>
+              <ul>
+                  <li>ピーナッツをフライパンで軽く炒めて香りを引き出します。</li>
+                  <li>赤唐辛子、ニンニク、砂糖、塩、ライムジュースをフードプロセッサーでペースト状にします。</li>
+                  <li>さらに炒めたピーナッツを加えて、しっかりとペースト状になるまでミキサーで混ぜます。</li>
+                  <li>仕上げに水を加えて、濃度を調整し、滑らかなソースにします。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">3</div>
+          <div>
+              <strong>野菜とソースを混ぜる</strong>
+              <ul>
+                  <li>準備した野菜の上にピーナッツソースをかけ、全体をよく混ぜ合わせます。</li>
+                  <li>必要に応じて、もう一度ソースを加えて調整します。</li>
+              </ul>
+          </div>
+      </div>
+
+      <div class="step">
+          <div class="step-number">4</div>
+          <div>
+              <strong>盛り付けと提供</strong>
+              <ul>
+                  <li>カレドックを皿に盛り付け、好みでさらにサンバルを追加します。</li>
+                  <li>新鮮なトウガラシの葉やライムを添えると、さらに風味が引き立ちます。</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- stop -->
+            </div>
+            <div class="des allowActive">
+                <div class="restaurant-box">
+                    <h2>アルフォンソのオススメ！</h2>
+                    <ul class="restaurant-list">
+                      <li>
+                        <a href="https://maps.app.goo.gl/DH6EzHEjWt9ZnhSaA" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - Dapur Sunda Fatmawati
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://maps.app.goo.gl/Cx9N1tBX6BrGWkim7" class="restaurant-link" target="_blank">
+                          <img src="../../icon/rumah1.png" alt="Icon" class="restaurant-icon"> ジャカルタ - IKAN BAKAR CIANJUR
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+            </div>
+        </div>
+    </div>
+
+    <script src="../foods.js"></script>
+    <script>
+      document.querySelector('.close-btn').addEventListener('click', function() {
+        gsap.to('body', { x: '100%', duration: 1, ease: 'power2.inOut' });
+        
+        setTimeout(function() {
+            window.location.href = '../jawabarat_list.html'; 
+        }, 1000); 
+      });
+    </script>
+    <footer class="footer">
+        <p>&copy; 2025 ALFONSOO~</p>
+      </footer>
+</body>
+</html>

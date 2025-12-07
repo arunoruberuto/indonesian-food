@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パレンバン - 360</title>
+  <link rel="preload" href="../pano/palembang360.jpg" as="image">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+  <style>
+
+.button-container {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    display: flex;
+    z-index: 1000;
+}
+
+.sticky-btn {
+    width: 60px;
+    height: 60px;
+    background-color: #1a2525;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition-property: transform, background-color, opacity;
+    transition-duration: 0.6s, 0.6s, 0.6s;
+    transition-delay: 0s, 0s, 0s;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1); 
+}
+
+.sticky-btn .icon {
+    width: 20px;
+    height: 20px;
+    stroke: white; 
+    transition: stroke 0.3s cubic-bezier(0.16, 1, 0.3, 1); 
+}
+
+.sticky-btn:hover {
+    background-color: transparent; 
+    transform: matrix(0.7, 0, 0, 0.7, 0, 0); 
+}
+
+.sticky-btn:hover .icon {
+    stroke: black;
+}
+
+    #fixed-button {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: none;
+      background: transparent;
+      color: #fff; 
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.7s ease; 
+      z-index: 1000;
+    }
+
+    #fixed-button .info-icon {
+      width: 18px;
+      height: 18px;
+      color: #fff; 
+    }
+
+    #fixed-button:hover {
+      background-color: #fff; 
+      color: #2c3e50; 
+    }
+
+    #fixed-button:hover .info-icon {
+      color: #2c3e50; 
+    }
+
+    a-scene {
+      width: 100%;
+      height: 100vh;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    .reveal-circle {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    transform: scale(0);
+    z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+  <div class="button-container">
+    <button class="sticky-btn mute-btn">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+            <path d="M3 12l9-9 9 9M3 12v9h18v-9"></path>
+            <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
+        </svg>
+    </button>
+    <button class="sticky-btn close-btn">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+            <path d="M18 6L6 18"></path>
+            <path d="M6 6l12 12"></path>
+        </svg>
+    </button>
+</div>
+  <!-- Scene A-Frame -->
+  <a-scene>
+    <!-- Panoramic Image -->
+    <a-sky src="../pano/palembang360.jpg" rotation="0 -90 0"></a-sky>
+
+    <!-- Floating Text (diupdate dengan nilai default) -->
+    <a-text
+      value="PALEMBANG"
+      position="-2.8 5 -6"
+      rotation="0 0 0"
+      scale="4 4 4"
+      color="black"
+      opacity="0.8"
+    ></a-text>
+  </a-scene>
+
+  <!-- Fixed Button -->
+  <button id="fixed-button" onclick="window.location.href='palembang_list.html'">
+    <svg class="info-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"></circle>
+      <line x1="12" y1="16" x2="12" y2="12"></line>
+      <line x1="12" y1="8" x2="12" y2="8"></line>
+    </svg>
+    Discover more
+  </button>
+
+  <script>
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Fungsi animasi Back
+    function handleBackClick(button) {
+        const circle = document.createElement('div');
+        circle.className = 'reveal-circle';
+        document.body.appendChild(circle);
+
+        const buttonRect = button.getBoundingClientRect();
+        const centerX = buttonRect.left + buttonRect.width / 2;
+        const centerY = buttonRect.top + buttonRect.height / 2;
+        circle.style.left = `${centerX}px`;
+        circle.style.top = `${centerY}px`;
+
+        gsap.fromTo(
+            circle,
+            { scale: 50, opacity: 1 },
+            { 
+                scale: 0, 
+                opacity: 0, 
+                duration: 1,
+                ease: 'power2.in',
+                onComplete: () => {
+                    window.location.href = '../map.html';
+                    circle.remove();
+                }
+            }
+        );
+
+        gsap.to(button, {
+            scale: 1.1,
+            duration: 0.3,
+            yoyo: true,
+            repeat: 1
+        });
+    }
+
+    // Ambil semua tombol Back (mute-btn dan close-btn)
+    const backButtons = document.querySelectorAll('.mute-btn, .close-btn');
+    backButtons.forEach(button => {
+        button.addEventListener('click', () => handleBackClick(button));
+    });
+});
+  </script>
+</body>
+</html>
